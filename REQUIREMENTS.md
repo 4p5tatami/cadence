@@ -2,7 +2,7 @@
 
 ## Desktop on Linux
 
-Install Rust stable and a C++ compiler, CMake 3.28 or newer, ALSA development headers, and the FLTK build dependencies. On Debian or Ubuntu, `./setup.sh` installs these packages and Rust if needed.
+Install [Rust stable](https://rustup.rs/) and a C++ compiler, CMake 3.28 or newer, ALSA development headers, and the FLTK build dependencies. On Debian or Ubuntu:
 
 ```bash
 sudo apt-get install -y build-essential cmake pkg-config libasound2-dev libpango1.0-dev \
@@ -13,7 +13,7 @@ If your distribution ships an older CMake, install a newer version and make sure
 
 ## Desktop on Windows
 
-Install [Rust stable](https://rustup.rs/), [CMake](https://cmake.org/download/) 3.28 or newer, and [Visual Studio Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) with **Desktop development with C++** and the Windows SDK. Open a new terminal after installation and run `./setup.ps1` to check your tools.
+Install [Rust stable](https://rustup.rs/), [CMake](https://cmake.org/download/) 3.28 or newer, and [Visual Studio Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) with **Desktop development with C++** and the Windows SDK. Open a new terminal after installation.
 
 ## Run the desktop app
 
